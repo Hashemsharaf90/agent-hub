@@ -1,0 +1,40 @@
+name: Tarea
+description: Tarea de implementación con alcance cerrado
+labels: ["needs-triage"]
+body:
+  - type: textarea
+    id: objective
+    attributes: { label: Objetivo, description: Qué se consigue con esta tarea, en una o dos frases. }
+    validations: { required: true }
+  - type: textarea
+    id: context
+    attributes: { label: Contexto, description: Por qué es necesaria; enlaces a docs. }
+    validations: { required: true }
+  - type: textarea
+    id: scope
+    attributes: { label: Alcance }
+    validations: { required: true }
+  - type: textarea
+    id: out_of_scope
+    attributes: { label: Fuera de alcance }
+    validations: { required: true }
+  - type: textarea
+    id: deps
+    attributes: { label: Dependencias, description: "Depende de: #… / Bloquea: #…" }
+    validations: { required: true }
+  - type: textarea
+    id: files
+    attributes: { label: Interfaces y archivos relevantes, description: Ficheros/directorios que la tarea puede modificar e interfaces que usa o implementa. }
+    validations: { required: true }
+  - type: textarea
+    id: requirements
+    attributes: { label: Requisitos de implementación }
+    validations: { required: true }
+  - type: textarea
+    id: acceptance
+    attributes: { label: Criterios de aceptación, description: "Lista de casillas - [ ]" }
+    validations: { required: true }
+  - type: textarea
+    id: testing
+    attributes: { label: Requisitos de testing }
+    validations: { required: true }

@@ -48,7 +48,7 @@ cd ../agent-hub-wt/14-claude-skills && pnpm install
 ```
 
 - Rama: `<type>/<N>-<slug>` con `type ∈ {feat, fix, chore, test, docs, spike}`.
-- Una worktree por issue, **fuera** del repo (`../agent-hub-wt/`), para que herramientas como Vitest o Biome no escaneen otras worktrees.
+- Una worktree por issue, **fuera** del checkout principal (`../agent-hub-wt/` para humanos). Cuando el orquestador delega con una herramienta que gestiona worktrees aisladas (p. ej. `delegate_task` de T3 Code), se usa la worktree que crea la herramienta; lo importante es una worktree y una rama por issue.
 - Nunca trabajar directamente en `main`. Nunca hacer `push --force` sobre una rama ajena.
 - Al integrar: `git worktree remove ../agent-hub-wt/<N>-<slug>` y borrar la rama.
 

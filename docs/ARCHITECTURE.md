@@ -1,6 +1,6 @@
 # Agent Hub — Arquitectura
 
-> Estado: **borrador para aprobación** · 2026-11-30
+> Estado: **aprobado** · 2026-11-30
 > Contratos de código en [INTERFACES.md](INTERFACES.md). Formatos nativos en [research/harness-formats.md](research/harness-formats.md).
 
 ## 1. Visión general

@@ -1,6 +1,6 @@
 # Agent Hub — Documento de requisitos del producto (PRD)
 
-> Estado: **borrador para aprobación** · Versión 0.1 · 2026-11-30
+> Estado: **aprobado** · Versión 0.1 · 2026-11-30
 > Documentos relacionados: [ARCHITECTURE.md](ARCHITECTURE.md) · [INTERFACES.md](INTERFACES.md) · [PLAN.md](PLAN.md) · [research/](research/)
 
 ## 1. Problema
@@ -98,7 +98,7 @@ Principios de experiencia:
 - **Seguridad ante concurrencia**: si un fichero cambió entre la previsualización y la aplicación, la aplicación se aborta y se re-planifica.
 - **Rendimiento**: catálogo de ~200 skills en < 1 s en local.
 - **Accesibilidad**: navegación por teclado, contraste AA, etiquetas ARIA en interruptores de la matriz.
-- **Idioma**: interfaz en español e inglés preparada (cadenas externalizadas); el MVP puede publicarse solo en uno.
+- **Idioma**: interfaz en **inglés** por defecto, con cadenas externalizadas desde el inicio para añadir español (#54).
 - **Portabilidad**: Node.js ≥ 22, macOS y Linux.
 
 ## 7. Métricas de éxito del MVP
@@ -107,9 +107,9 @@ Principios de experiencia:
 - 0 pérdidas de configuración en los tests de preservación (comentarios, claves desconocidas) y en el E2E.
 - Los harnesses reales cargan correctamente lo que escribe Agent Hub (verificación de humo con `claude mcp list` y `codex mcp list` en sandbox).
 
-## 8. Preguntas abiertas (para decisión del responsable de producto)
+## 8. Decisiones del responsable de producto (2026-11-30)
 
-1. **Licencia del proyecto** (MIT propuesta). Afecta a si podemos portar código de Canonfig (MIT) y de `vercel-labs/skills` (MIT) con atribución.
-2. **Visibilidad del repositorio**: se crea privado por defecto; ¿se abre a la comunidad?
-3. **Idioma por defecto de la UI** (propuesta: inglés por alcance de comunidad, con español disponible).
-4. ¿Debe el MVP mostrar y gestionar skills de `~/.codex/skills` (ubicación heredada presente en instalaciones existentes) o solo leerlas? (Propuesta: solo lectura + aviso.)
+1. **Licencia: MIT** (`LICENSE`). Permite portar fragmentos de Canonfig y `vercel-labs/skills` (ambos MIT) conservando su aviso de copyright en `THIRD_PARTY_NOTICES.md`.
+2. **Repositorio público.**
+3. **Idioma por defecto de la UI: inglés.** Las cadenas se externalizan desde el principio; el español llega con #54.
+4. Skills de `~/.codex/skills` (ubicación heredada): **solo lectura + aviso** (propuesta por defecto, sin objeciones).

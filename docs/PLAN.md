@@ -1,6 +1,6 @@
 # Agent Hub — Plan del proyecto y grafo de dependencias
 
-> Estado: **borrador para aprobación** · 2026-11-30
+> Estado: **aprobado** · 2026-11-30
 > Fuente de verdad: GitHub Issues + Project. Este documento se genera a partir de `scripts/github/backlog/*.md` (validar con `node scripts/github/backlog.mjs`).
 > Números de issue = números de GitHub (repositorio nuevo, creadas en orden).
 
@@ -282,4 +282,4 @@ Una ola empieza cuando están integradas las dependencias de sus issues; no hace
 - Editar la issue en GitHub es la fuente de verdad; si cambian dependencias, actualizar también `scripts/github/backlog/*.md` y este documento.
 - `node scripts/github/backlog.mjs` valida numeración, secciones obligatorias, dependencias y ciclos.
 - `node scripts/github/create-issues.mjs <owner/repo>` crea etiquetas, hitos, issues y relaciones "blocked by" (idempotente).
-- `node scripts/github/setup-project.mjs <owner/repo>` crea/actualiza el Project con sus campos y estados (requiere el scope `project`).
+- `node scripts/github/setup-project.mjs <owner/repo> --number <N>` configura el Project existente (estados, campos) y añade las issues; sin `--number`, lo crea (requiere el scope `project`). Project actual: https://github.com/users/nahuelcostac/projects/2

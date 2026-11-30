@@ -42,7 +42,7 @@ Dependencias permitidas: `contracts ← config-io ← core ← adapter-* ← ser
 - Errores esperables → `Diagnostic` o `AgentHubError` con `code` de `ErrorCode`.
 - Secretos: nunca en logs, DTOs, diffs, fixtures ni mensajes de commit. Usa las utilidades de redacción del core.
 - Interfaces públicas: las de `docs/INTERFACES.md`. Cambiarlas requiere issue `type:contract-change`.
-- Identificadores y comentarios de código en inglés; documentación de usuario y de proyecto en español.
+- Identificadores, comentarios de código y **textos de la interfaz en inglés** (idioma por defecto de la UI; cadenas siempre externalizadas). Documentación de proyecto en español.
 - Sin dependencias nuevas sin justificarlas en la PR. Añádelas solo al `package.json` de tu paquete.
 
 ## Tests
